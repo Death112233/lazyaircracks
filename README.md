@@ -62,4 +62,4 @@ Pull requests are always welcomed.
 
 ## License
 
-LazyAircrack is under the terms of the [MIT License](https://www.tldrlegal.com/l/mit).
+LazyAircrack is under the terms of the [MIT License](https://www.tldrlegal.com/l/mit).//
